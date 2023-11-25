@@ -61,7 +61,9 @@ A long-barreled pump-action shotgun, with an even lower rate of fire but greater
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
-The classic broomstick. Its single-shot damage is quite lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession makes it stand out. Use this when you need to get up close and personal--or when you need to get someone off your lawn. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+The classic broomstick. Its single-shot damage is quite lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession makes it stand out. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
+
+This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Automatic Shotgun
 [image pending]
@@ -80,12 +82,14 @@ Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, S
 
 The Heavy AR is a bulk, unwieldy, and downright _wild_ automatic rifle. But don't be fooled by its heavy recoil or fast accuracy dropoff from automatic fire--this beast is tameable. Above-average damage output (countering its reduced rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. When contesting targets at medium range, consider firing single shots or short bursts to maintain accuracy.
 
+This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
 ## Battle Rifle
 [image pending]
 
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The long-necked bigger brother of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but struggles in close quarters due to its lower ammo capacity and fire rate.
+The bigger brother of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but struggles in close quarters due to its lower ammo capacity and fire rate.
 
 ## Machine Gun
 [image pending]
@@ -96,10 +100,44 @@ The Machine Gun (considered a rifle for the sake of simplicity) is what you get 
 
 ***
 
-## Machine Gun
+## Infantry Rifle
 [image pending]
 
-Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
-The Machine Gun (considered a rifle for the sake of simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun together. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
+This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, a fire rate better than higher-powered rifles but not as fast as the automatics, an acceptable ammo capacity, and excellent accuracy--the Infantry Rifle is a versatile choice of weapon for engaging targets from extended ranges.
+
+This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
+## Automatic Sniper Rifle
+[image pending]
+
+Ammo Type: Advanced Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
+
+Recently rechambered for higher-powered, higher-caliber rounds, the Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. It's powerful and accurate, but loses accuracy quickly during automatic fire, and suffers from a significantly slower fire rate than other automatic rifles. Mastering this weapon requires precision and discipline.
+
+## Hunting Rifle
+[image pending]
+
+Ammo Type: Advanced Bullets **|** Capacity: 1 **|** Attachments: Barrel, Scope, Underbarrel
+
+A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the biggest and baddest creatures out there, and do so with exceptional accuracy. Since it can only hold 1 shot at a time, there's a lengthy delay between shots, so make each one count.
+
+This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
+## Bolt Action Rifle
+[image pending]
+
+Ammo Type: Medium Bullets **|** Capacity: 4 **|** Attachments: Barrel, Scope
+
+The Bolt Action Rifle is a mechanically simple rifle, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with practically pinpoint accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers the cheaper Medium Bullet as its ammunition, saving you extra resources when crafting spare bullets for it.
+
+This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
+## Sniper Rifle
+[image pending]
+
+Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope, Underbarrel
+
+A fully-matured, militarized bolt-action rifle design, optimized for pinpoint accuracy and delivering excellent single-shot damage by firing higher-caliber ammunition. The Sniper Rifle strikes a balance between fire rate and raw power--fitting right between the semi-automatic Rifle from CGM and the breechloading Hunting Rifle in performance.
 
