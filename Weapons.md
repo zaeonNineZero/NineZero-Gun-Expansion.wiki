@@ -21,6 +21,8 @@ Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, St
 
 The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire but mediocre accuracy. While ill-suited to long-range gunfights, in close quarters the Micro SMG can chew through the competition almost as fast as it chews through ammunition.
 
+In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
+
 ## Submachine Gun
 [image pending]
 
@@ -34,3 +36,36 @@ The Machine Pistol's bigger brother. An automatic carbine chambered in low-calib
 Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, so fire in short, controlled bursts if exchanging fire at long range.
+
+***
+# Shotguns
+***
+## Pump Shotgun
+[image pending]
+
+Ammo Type: Shells **|** Capacity: 8 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+A fairly basic pump-action shotgun, much like the stock CGM Shotgun. It has a low rate of fire and high damage per shot.
+
+This gun uses the original Shotgun model from CGM Audio/Visual Enhancements, prior to being modified into a semi-auto-style design.
+
+## Hunting Shotgun
+[image pending]
+
+Ammo Type: Shells **|** Capacity: 4 **|** Attachments: Barrel, Scope
+
+A long-barreled pump-action shotgun, with an even lower rate of fire but greater damage per shot, as well as lower spread. This shotgun was designed with hunting big game, hence its focus on damage. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
+## Double Barreled Shotgun
+[image pending]
+
+Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
+
+The classic broomstick. Its single-shot damage is quite lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession makes it stand out. Use this when you need to get up close and personal--or when you need to get someone off your lawn. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+
+## Automatic Shotgun
+[image pending]
+
+Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but this is offset by its fire rate. All that fire power also means high recoil, making it unwieldy without the use of a shoulder stock.
