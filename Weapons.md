@@ -2,4 +2,4 @@ NZGE's primary content is new guns in the style of stock CGM guns. These include
 
 
 ***
-# Shotgun
+## Shotgun
