@@ -27,3 +27,10 @@ The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machin
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 The Machine Pistol's bigger brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
+
+## Rapid SMG
+[image pending]
+
+Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, so fire in short, controlled bursts if exchanging fire at long range.
