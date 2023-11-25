@@ -68,4 +68,38 @@ The classic broomstick. Its single-shot damage is quite lackluster, as is its ac
 
 Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but this is offset by its fire rate. All that fire power also means high recoil, making it unwieldy without the use of a shoulder stock.
+The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but this is offset by its fire rate. All that firepower also means high recoil, making it unwieldy without the use of a shoulder stock.
+
+***
+# Rifles
+***
+## Heavy Assault Rifle
+[image pending]
+
+Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+The Heavy AR is a bulk, unwieldy, and downright _wild_ automatic rifle. But don't be fooled by its heavy recoil or fast accuracy dropoff from automatic fire--this beast is tameable. Above-average damage output (countering its reduced rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. When contesting targets at medium range, consider firing single shots or short bursts to maintain accuracy.
+
+## Battle Rifle
+[image pending]
+
+Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+The long-necked bigger brother of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but struggles in close quarters due to its lower ammo capacity and fire rate.
+
+## Machine Gun
+[image pending]
+
+Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+The Machine Gun (considered a rifle for the sake of simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun together. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
+
+***
+
+## Machine Gun
+[image pending]
+
+Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+The Machine Gun (considered a rifle for the sake of simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun together. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
+
