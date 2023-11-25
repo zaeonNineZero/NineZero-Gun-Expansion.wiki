@@ -112,9 +112,9 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 ## Automatic Sniper Rifle
 [image pending]
 
-Ammo Type: Advanced Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
+Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
-Recently rechambered for higher-powered, higher-caliber rounds, the Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. It's powerful and accurate, but loses accuracy quickly during automatic fire, and suffers from a significantly slower fire rate than other automatic rifles. Mastering this weapon requires precision and discipline.
+The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. As its name would suggest, this rifle is capable of automatic fire, albeit at a significantly slower fire rate than the other automatic rifles. While not as powerful as other sniper rifles, the "Auto Sniper" chambers the lighter and cheaper Medium Bullet, saving you resources when crafting more ammo for it.
 
 ## Hunting Rifle
 [image pending]
