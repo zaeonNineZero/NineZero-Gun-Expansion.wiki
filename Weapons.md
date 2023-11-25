@@ -1,0 +1,1 @@
+All weapons, ranging from pistols, to rifles, and more.
