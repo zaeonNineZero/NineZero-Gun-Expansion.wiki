@@ -7,6 +7,8 @@ NZGE's primary content is new guns in the style of the base CGM guns. These incl
 ## Revolver
 [image pending]
 
+Added in: v1.0.0
+
 Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
 A tried-and-true classic, the six-shooter Revolver trades the versatility of the Pistol for more power. It has a lower fire rate but better damage per shot, and is slightly more accurate. These characteristics reward players with steady aim and a disciplined trigger finger.
@@ -17,6 +19,8 @@ A tried-and-true classic, the six-shooter Revolver trades the versatility of the
 ## Micro SMG
 [image pending]
 
+Added in: v1.0.0
+
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
 The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire but mediocre accuracy. While ill-suited to long-range gunfights, in close quarters the Micro SMG can chew through the competition almost as fast as it chews through ammunition.
@@ -26,12 +30,16 @@ In early versions of NZGE, this gun was called the "Uzi", and this is reflected 
 ## Submachine Gun
 [image pending]
 
+Added in: v1.0.0
+
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 The Machine Pistol's bigger brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
 
 ## Rapid SMG
 [image pending]
+
+Added in: v1.3.0
 
 Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
@@ -43,14 +51,18 @@ This Submachine Gun is much like the Micro SMG--only it's fully grown into a spe
 ## Pump Shotgun
 [image pending]
 
+Added in: v1.3.0
+
 Ammo Type: Shells **|** Capacity: 8 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 A fairly basic pump-action shotgun, much like the stock CGM Shotgun. It has a low rate of fire and high damage per shot.
 
-This gun uses the original Shotgun model from CGM Audio/Visual Enhancements, prior to being modified into a semi-auto-style design.
+This gun uses the original Shotgun model from CGM Audio/Visual Enhancements, prior to the v1.3.0 update.
 
 ## Hunting Shotgun
 [image pending]
+
+Added in: v1.1.0
 
 Ammo Type: Shells **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
@@ -58,6 +70,8 @@ A long-barreled pump-action shotgun, with an even lower rate of fire but greater
 
 ## Double Barreled Shotgun
 [image pending]
+
+Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
@@ -67,6 +81,8 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 
 ## Automatic Shotgun
 [image pending]
+
+Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
@@ -78,6 +94,8 @@ The big brother among shotguns is a fully automatic beast, delivering sustained 
 ## Heavy Assault Rifle
 [image pending]
 
+Added in: v1.0.0
+
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 The Heavy AR is a bulk, unwieldy, and downright _wild_ automatic rifle. But don't be fooled by its heavy recoil or fast accuracy dropoff from automatic fire--this beast is tameable. Above-average damage output (countering its reduced rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. When contesting targets at medium range, consider firing single shots or short bursts to maintain accuracy.
@@ -87,12 +105,16 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 ## Battle Rifle
 [image pending]
 
+Added in: v1.0.0
+
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 The bigger brother of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but struggles in close quarters due to its lower ammo capacity and fire rate.
 
 ## Machine Gun
 [image pending]
+
+Added in: v1.2.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
@@ -103,6 +125,8 @@ The Machine Gun (considered a rifle for the sake of simplicity) is what you get 
 ## Infantry Rifle
 [image pending]
 
+Added in: v1.3.0
+
 Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
 This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, a fire rate better than higher-powered rifles but not as fast as the automatics, an acceptable ammo capacity, and excellent accuracy--the Infantry Rifle is a versatile choice of weapon for engaging targets from extended ranges.
@@ -112,6 +136,8 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 ## Automatic Sniper Rifle
 [image pending]
 
+Added in: v1.3.0
+
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
 The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. As its name would suggest, this rifle is capable of automatic fire, albeit at a significantly slower fire rate than the other automatic rifles. While not as powerful as other sniper rifles, the "Auto Sniper" chambers the lighter and cheaper Medium Bullet, saving you resources when crafting more ammo for it.
@@ -119,14 +145,20 @@ The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a ve
 ## Hunting Rifle
 [image pending]
 
+Added in: v1.0.0 (Reworked in v1.3.0)
+
 Ammo Type: Advanced Bullets **|** Capacity: 1 **|** Attachments: Barrel, Scope, Underbarrel
 
 A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the biggest and baddest creatures out there, and do so with exceptional accuracy. Since it can only hold 1 shot at a time, there's a lengthy delay between shots, so make each one count.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
+Prior to v1.3.0, the Hunting Rifle used the same model as the recently added Bolt Action Rifle, as well as different sounds and stats.
+
 ## Bolt Action Rifle
 [image pending]
+
+Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
@@ -134,8 +166,12 @@ The Bolt Action Rifle is a mechanically simple rifle, loading from a sliding cha
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
+The Bolt Action Rifle uses the same model used by the Hunting Rifle prior to the v1.3.0 updated.
+
 ## Sniper Rifle
 [image pending]
+
+Added in: v1.0.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope, Underbarrel
 
