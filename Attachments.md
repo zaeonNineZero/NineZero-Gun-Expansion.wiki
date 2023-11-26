@@ -36,14 +36,16 @@ Added in: v1.1.0
 This unobtrusive reflex sight provides no additional zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, making it easier to spot flanking targets or aim in close quarters.
 
 ## Chevron Scope
-[image pending]
+![chevron_scope_ads](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/47c993dd-cba7-4c8d-8572-3e2a17b67962)
+![chevron_scope_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4a255e3f-7119-42a7-a026-c6cdaf5918e3)
 
 Added in: v1.3.0
 
 A medium-zoom scope optimized for mid-to-long-range combat whilst maintaining a more compact frame than larger scopes. It fits between the Medium Scope and Long Scope in zoom and size.
 
 ## Ballistic Scope
-[image pending]
+![ballistic_scope_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/c73244b4-0444-4573-9c04-efbb6b09c85f)
+![ballistic_scope_ads](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/55a7e800-02b7-4b62-8d9e-d5888d95fbb1)
 
 Added in: v1.2.0
 
@@ -60,35 +62,35 @@ Added in: v1.0.0
 Just a tactical stock that can be recolored using dyes. It otherwise looks the same as the tactical stock and has the same stat modifiers.
 
 ## Solid Stock
-[image pending]
+![solid_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/de31a59b-16ba-4bc9-8a36-239c29cdf8ba)
 
 Added in: v1.0.0
 
 A solid rifle stock that provides a sturdy shoulder resting point. It reduces recoil and spread better than both the light stock and tactical stock, but reduces ADS speed by a fair amount.
 
 ## Stabilizing Stock
-[image pending]
+![stabilizing_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/19bc1073-2adf-4274-ae60-a76664334ab1)
 
 Added in: v1.0.0
 
 Fitting between the Tactical Stock and the Weighted Stock, the Stabilizing Stock reduces recoil and spread significantly without reducing the fire rate. It reduces ADS speed less than the Weighted Stock as well, which helps in situations where faster target acquisition is required.
 
 ## Carbine Stock
-[image pending]
+![carbine_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/04a25e48-fd08-4f1d-82d3-05d7024b4f08)
 
 Added in: v1.1.0
 
 A comfortable stock with similar stat modifiers to the Tactical Stock, with overall slightly better recoil reduction. It also looks particularly nice on a variety of guns, from shotguns to rifles.
 
 ## Short Stock
-[image pending]
+![short_stock_redner](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ddef2fb4-fcb4-4dc9-9c6e-03195056f737)
 
 Added in: v1.1.0
 
 A shorter version of the Light Stock. It logically provides half the recoil and spread reduction compared to the Light Stock, but without reducing ADS speed.
 
 ## Marksman Stock
-[image pending]
+![marksman_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/fffb3d9c-f8bf-45cf-af96-3588d713de52)
 
 Added in: v1.1.0
 
@@ -98,7 +100,7 @@ A heavier variant of the Solid Stock with an added cheek rest. It significantly 
 # Underbarrel
 ***
 ## Horizontal Grip
-[image pending]
+![horizontal_grip_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2161632e-cfc1-49dc-9aed-e8a0df5d5f11)
 
 Added in: v1.1.0
 
