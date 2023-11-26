@@ -17,7 +17,7 @@ A tried-and-true classic, the six-shooter Revolver trades the versatility of the
 # Submachine Guns
 ***
 ## Micro SMG
-[image pending]
+![micro_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/0d13f387-7eec-4b50-b811-f79b7c094f65)
 
 Added in: v1.0.0
 
@@ -37,7 +37,7 @@ Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, St
 The Machine Pistol's bigger brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
 
 ## Rapid SMG
-[image pending]
+![rapid_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f54834d6-1277-4d70-a864-38b31809e682)
 
 Added in: v1.3.0
 
@@ -49,7 +49,7 @@ This Submachine Gun is much like the Micro SMG--only it's fully grown into a spe
 # Shotguns
 ***
 ## Pump Shotgun
-[image pending]
+![pump_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/09e76247-3649-4a61-8855-c34540dcd905)
 
 Added in: v1.3.0
 
