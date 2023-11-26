@@ -3,7 +3,7 @@ Only one ammo item is added in NZGE.
 ***
 
 # Medium Bullet
-[image pending]
+![medium_bullet_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/84071a3c-6646-496d-a15e-01aa4e19186a)
 
 Added in: v1.0.0
 
