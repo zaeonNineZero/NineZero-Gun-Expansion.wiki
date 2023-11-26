@@ -55,7 +55,7 @@ A full-sized sniper's scope for maximum zoom. It has the highest zoom of any sco
 # Stocks
 ***
 ## Dyeable Tactical Stock
-[image pending]
+![dyeable_tactical_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/86223854-657a-4464-9399-c739a79b14ae)
 
 Added in: v1.0.0
 
