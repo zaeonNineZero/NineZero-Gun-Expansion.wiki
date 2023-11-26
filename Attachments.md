@@ -22,7 +22,7 @@ The muzzle brake redirects a gun's exhaust gases to help reduce recoil. Its weig
 
 Added in: v1.1.0
 
-This rifled barrel attachment improves projectile accuracy and velocity, which in turn improves damage slightly. Its size reduces ADS speed slightly.
+This attachable barrel extension improves projectile accuracy and velocity, which in turn improves damage slightly. Its size reduces ADS speed slightly.
 
 ***
 # Scopes
