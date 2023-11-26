@@ -36,8 +36,8 @@ Added in: v1.1.0
 This unobtrusive reflex sight provides no additional zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, making it easier to spot flanking targets or aim in close quarters.
 
 ## Chevron Scope
-![chevron_scope_ads](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/47c993dd-cba7-4c8d-8572-3e2a17b67962)
 ![chevron_scope_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4a255e3f-7119-42a7-a026-c6cdaf5918e3)
+![chevron_scope_ads](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/47c993dd-cba7-4c8d-8572-3e2a17b67962)
 
 Added in: v1.3.0
 
