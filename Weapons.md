@@ -5,7 +5,7 @@ NZGE's primary content is new guns in the style of the base CGM guns. These incl
 # Pistols
 ***
 ## Revolver
-![]([Imgur](https://imgur.com/dKk12V1))
+![](https://imgur.com/dKk12V1)
 
 Added in: v1.0.0
 
