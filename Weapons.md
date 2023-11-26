@@ -60,7 +60,7 @@ A fairly basic pump-action shotgun, much like the stock CGM Shotgun. It has a lo
 This gun uses the original Shotgun model from CGM Audio/Visual Enhancements, prior to the v1.3.0 update.
 
 ## Hunting Shotgun
-[image pending]
+![hunting_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/d0939397-0327-4d0f-9b09-4500a0b64b64)
 
 Added in: v1.1.0
 
@@ -69,7 +69,7 @@ Ammo Type: Shells **|** Capacity: 4 **|** Attachments: Barrel, Scope
 A long-barreled pump-action shotgun, with an even lower rate of fire but greater damage per shot, as well as lower spread. This shotgun was designed with hunting big game, hence its focus on damage. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Double Barreled Shotgun
-[image pending]
+![double_barreled_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/89b9dd70-8878-4c54-88ac-4b5b5a58206a)
 
 Added in: v1.2.0
 
@@ -80,7 +80,7 @@ The classic broomstick. Its single-shot damage is quite lackluster, as is its ac
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Automatic Shotgun
-[image pending]
+![automatic_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/01068833-af66-4040-ac51-850dea5c607a)
 
 Added in: v1.2.0
 
@@ -92,7 +92,7 @@ The big brother among shotguns is a fully automatic beast, delivering sustained 
 # Rifles
 ***
 ## Heavy Assault Rifle
-[image pending]
+![heavy_assault_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ff597bf1-f20d-4a8b-ba8b-b3e85467728c)
 
 Added in: v1.0.0
 
@@ -103,7 +103,7 @@ The Heavy AR is a bulk, unwieldy, and downright _wild_ automatic rifle. But don'
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Battle Rifle
-[image pending]
+![battle_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/3a80bf39-2089-459c-ae24-4c038b385964)
 
 Added in: v1.0.0
 
@@ -112,7 +112,7 @@ Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, S
 The bigger brother of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but struggles in close quarters due to its lower ammo capacity and fire rate.
 
 ## Machine Gun
-[image pending]
+![machine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/bb9a1db1-603c-46de-9ec5-013e7cf848a5)
 
 Added in: v1.2.0
 
@@ -123,7 +123,7 @@ The Machine Gun (considered a rifle for the sake of simplicity) is what you get 
 ***
 
 ## Infantry Rifle
-[image pending]
+![infantry_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/b6d103cb-a5b9-459f-8ce2-b542e0ef9966)
 
 Added in: v1.3.0
 
@@ -134,16 +134,16 @@ This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Automatic Sniper Rifle
-[image pending]
+![automatic_sniper_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/6af9c2c9-af99-4208-bed4-632887f70e02)
 
 Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
-The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. As its name would suggest, this rifle is capable of automatic fire, albeit at a significantly slower fire rate than the other automatic rifles. While not as powerful as other sniper rifles, the "Auto Sniper" chambers the lighter and cheaper Medium Bullet, saving you resources when crafting more ammo for it.
+The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. As its name would suggest, this rifle is capable of automatic fire, albeit at a significantly slower fire rate than the other automatic rifles. While not as powerful as other sniper rifles, the "Auto Sniper" chambers the lighter and cheaper Medium Bullet, which enables its fast fire rate and gives it a comparatively high ammo capacity.
 
 ## Hunting Rifle
-[image pending]
+![hunting_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/61a5d010-ea9d-479f-bad8-6ce8af56ac4a)
 
 Added in: v1.0.0 (Reworked in v1.3.0)
 
@@ -156,7 +156,7 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 Prior to v1.3.0, the Hunting Rifle used the same model as the recently added Bolt Action Rifle, as well as different sounds and stats.
 
 ## Bolt Action Rifle
-[image pending]
+![bolt_action_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/097c355e-5303-4318-bc45-7fc1ad72a1e9)
 
 Added in: v1.3.0
 
@@ -169,7 +169,7 @@ This gun is a 'vintage-style' weapon that supplements some of its iron cost with
 The Bolt Action Rifle uses the same model used by the Hunting Rifle prior to the v1.3.0 updated.
 
 ## Sniper Rifle
-[image pending]
+![sniper_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/21b75159-36bf-496d-b401-df0d8b520e3f)
 
 Added in: v1.0.0
 
