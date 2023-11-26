@@ -4,21 +4,21 @@ NZGE also adds over a dozen attachments to use with both the addon's guns and th
 # Barrels
 ***
 ## Flash Hider
-[image pending]
+![flash_hider_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ad89f625-f26c-40e7-b042-16c2ca7af991)
 
 Added in: v1.1.0
 
 A simple muzzle attachment to reduce muzzle flash intensity and slightly decrease acoustic range. It has no other stat modifiers.
 
 ## Muzzle Brake
-[image pending]
+![muzzle_brake_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/659cc3e5-9e72-4f8a-89c0-75d1bfda76e5)
 
 Added in: v1.1.0
 
 The muzzle brake redirects a gun's exhaust gases to help reduce recoil. Its weight inherently reduces ADS speed by a small amount.
 
 ## Extended Barrel
-[image pending]
+![extended_barrel_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2239c030-30be-45c4-9b7d-041b9bb88d58)
 
 Added in: v1.1.0
 
@@ -28,7 +28,8 @@ This screw-on rifled barrel improves projectile accuracy and velocity, which in 
 # Scopes
 ***
 ## Dot Sight
-[image pending]
+![dot_sight_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/8f88b349-a30c-4c8d-a1e5-39bc23159de8)
+![dot_sight_ads](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/49549f48-068e-4cb2-a8af-64757e2701c6)
 
 Added in: v1.1.0
 
