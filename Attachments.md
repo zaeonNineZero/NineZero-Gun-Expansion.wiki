@@ -9,4 +9,4 @@ NZGE also adds over a dozen attachments to use with both the addon's guns and th
 
 Added in: v1.1.0
 
-A simple muzzle attachment to slightly reduce muzzle flash and acoustic range.
+A simple muzzle attachment to reduce muzzle flash intensity and slightly decrease acoustic range. It has no other stat modifiers.
