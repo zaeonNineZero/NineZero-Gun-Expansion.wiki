@@ -1,4 +1,4 @@
-![Imgur](https://imgur.com/daU89a0)
+![logo](https://imgur.com/daU89a0 "Logo")
 
 Welcome to the wiki for **NineZero's Gun Expansion**!
 
