@@ -28,7 +28,7 @@ The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machin
 In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
 
 ## Submachine Gun
-[image pending]
+![submachine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f1ac67e1-fd34-46a8-ba8e-4f394d1aee01)
 
 Added in: v1.0.0
 
