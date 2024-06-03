@@ -8,9 +8,27 @@ NZGE's primary content is new guns in the style of the base CGM guns. These incl
 ![revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/7e37da7d-2e79-428d-b9bb-3405e9ae9515)
 
 
-Added in: v1.0.0
+Added in: v1.0.0 (Overhauled in v1.4.0)
 
 Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
+
+A tried-and-true classic, the six-shooter Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
+
+## Heavy Pistol
+![heavy_pistol_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/d3090563-1d18-4b08-a026-aa1a07cf2644)
+
+Added in: v1.4.0
+
+Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
+
+The Heavy Pistol isn't just named for its size - it packs a significant punch too. It is chambered for Advanced Bullets, rather than Basic Bullets, giving it more power (and recoil) than the Revolver. 
+
+## Heavy Revolver
+![revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/7e37da7d-2e79-428d-b9bb-3405e9ae9515)
+
+Added in: v1.0.0 (Overhauled in v1.4.0)
+
+Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
 A tried-and-true classic, the six-shooter Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
 
@@ -45,6 +63,15 @@ Added in: v1.3.0
 Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, so fire in short, controlled bursts if exchanging fire at medium range.
+
+## Compact SMG
+![submachine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f1ac67e1-fd34-46a8-ba8e-4f394d1aee01)
+
+Added in: v1.4.0
+
+Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+An alternative submachine gun configuration, with its mag well built into the rear grip. It is almost identical stat-wise to the regular SMG, with slightly less recoil and marginally greater spread.
 
 ***
 # Shotguns
