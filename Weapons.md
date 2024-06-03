@@ -42,7 +42,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
-The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire and barely acceptable accuracy. While ill-suited to long-range gunfights, in close quarters the Micro SMG can chew through the competition almost as fast as it chews through ammunition.
+The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire and barely acceptable accuracy. While ill-suited to long-range gunfights, the Micro SMG can chew through the competition in close quarters almost as fast as it chews through ammunition.
 
 In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
 
@@ -103,7 +103,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
-The classic broomstick. Its single-shot damage is a bitlackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession give it a signature one-two punch that can't be beat. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
+The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession give it a signature one-two punch that can't be beat. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -126,7 +126,7 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Heavy AR is a bold, bulky, and boisterous automatic rifle. Greater damage output (offset by a lower rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. Its high recoil and fast accuracy dropoff during automatic fire can make it unwieldy at times. Consider firing single shots or short bursts when pushing against medium-range targets.
+The Heavy AR is a big and bold automatic rifle. Greater damage output (offset by a lower rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. Its high recoil and higher maximum spread during automatic fire can sometimes make it unwieldy. Use single shots or short bursts against medium-range targets to minimize the impact of its recoil.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -137,7 +137,18 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The specialized cousin of the Assault Rifle. This long-barreled automatic rifle specializes in power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but underperforms a bit in close quarters due to its lower ammo capacity and fire rate.
+The specialized bigger brother of the Assault Rifle. This long-barreled automatic rifle is tuned for power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but underperforms a bit in close quarters due to its lower ammo capacity and fire rate.
+
+## Bullpup Rifle
+![bullpup_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4aa6c007-ac65-4499-8573-46ecb15a4331)
+
+Added in: v1.4.0
+
+Ammo Type: Medium Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
+
+An unusual counterpart to the Assault Rifle, with its mag well placed behind the main grip. The Bullpup Rifle has an integrated stock that reduces base spread and recoil; as such it cannot take any stock attachments.
+
+It uses Medium Bullets by default and accordingly deals more damage per shot than the Assault Rifle to compensate for using more expensive ammo.
 
 ## Machine Gun
 ![machine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/bb9a1db1-603c-46de-9ec5-013e7cf848a5)
@@ -146,7 +157,7 @@ Added in: v1.2.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Machine Gun (considered a rifle for the sake of simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun together. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
+The Machine Gun (considered a rifle for simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
 
 ***
 
@@ -157,7 +168,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
-This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than higher-powered rifles, an acceptable ammo capacity, and excellent accuracy--the Infantry Rifle is a versatile weapon of choice for engaging targets from a distance. Add a scope, and and you can even use it as a semi-automatic sniper rifle!
+This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than higher-powered rifles, an acceptable ammo capacity, and excellent accuracy--the Infantry Rifle is a versatile weapon of choice for engaging targets from a distance. Add a scope, and you can use it like a semi-automatic sniper rifle.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -168,7 +179,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
-The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. As its name would suggest, this rifle is capable of automatic fire, albeit at a significantly slower fire rate than the other automatic rifles. While not as powerful as other sniper rifles, the "Auto Sniper" chambers the lighter and cheaper Medium Bullet, which enables its fast fire rate and gives it a comparatively high ammo capacity.
+The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. Its rate of fire is slower compared to other automatic weapons, but faster than every marksman/sniper-class rifle - and (as the name suggests) it's fully automatic. It chambers the lighter Medium Bullet instead of Advanced Bullets, which does limit its damage output slightly.
 
 ## Hunting Rifle
 ![hunting_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/61a5d010-ea9d-479f-bad8-6ce8af56ac4a)
@@ -177,7 +188,7 @@ Added in: v1.0.0 (Reworked in v1.3.0)
 
 Ammo Type: Advanced Bullets **|** Capacity: 1 **|** Attachments: Barrel, Scope, Underbarrel
 
-A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the biggest and baddest creatures out there, with the accuracy needed to do it from long range. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots.
+A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the biggest and baddest of creatures out there, with the accuracy needed to do it from way down range. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -190,7 +201,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
-The Bolt Action Rifle is mechanically simple, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with very high accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers the cheaper Medium Bullet as its ammunition, saving you extra resources when crafting spare bullets for it.
+The Bolt Action Rifle is mechanically simple, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with very high accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers the cheaper Medium Bullet as its ammunition, which is cheaper to produce compared to the more powerful Advanced Bullet.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
