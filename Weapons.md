@@ -21,16 +21,16 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
 
-The Heavy Pistol isn't just named for its size - it packs a significant punch too. It is chambered for Advanced Bullets, rather than Basic Bullets, giving it more power (and recoil) than the Revolver. 
+Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. With more power (and recoil) than the Revolver, this pistol is a weapon whose power you can feel. And if you can handle that much power, it'll make you feel like a boss. 
 
 ## Heavy Revolver
-![revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/7e37da7d-2e79-428d-b9bb-3405e9ae9515)
+![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
 
 Added in: v1.0.0 (Overhauled in v1.4.0)
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-A tried-and-true classic, the six-shooter Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
+The Heavy Revolver isn't just a handgun -- it's a hand_cannon_. It's practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. Above all else, it's the biggest and coolest revolver in the west, east, north, south, and everywhere in between.
 
 ***
 # Submachine Guns
