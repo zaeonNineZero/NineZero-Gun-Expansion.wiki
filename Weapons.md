@@ -5,13 +5,14 @@ NZGE's primary content is new guns in the style of the base CGM guns. These incl
 # Pistols
 ***
 ## Revolver
-![revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/07d2dae4-237e-4119-9dd2-4b921393f082)
+![revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/7e37da7d-2e79-428d-b9bb-3405e9ae9515)
+
 
 Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-A tried-and-true classic, the six-shooter Revolver trades the versatility of the Pistol for more stopping power. It has a lower fire rate but better damage per shot, and is slightly more accurate. These characteristics reward players with steady aim and a disciplined trigger finger.
+A tried-and-true classic, the six-shooter Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
 
 ***
 # Submachine Guns
