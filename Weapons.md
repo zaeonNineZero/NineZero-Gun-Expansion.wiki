@@ -62,7 +62,7 @@ Added in: v1.3.0
 
 Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, so fire in short, controlled bursts if exchanging fire at medium range.
+This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, but this can be mitigated with stock and grip attachments.
 
 ## Compact SMG
 ![submachine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f1ac67e1-fd34-46a8-ba8e-4f394d1aee01)
@@ -71,7 +71,7 @@ Added in: v1.4.0
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-An alternative submachine gun configuration, with its mag well built into the rear grip. It is almost identical stat-wise to the regular SMG, with slightly less recoil and marginally greater spread.
+An alternative submachine gun configuration, with its mag well built into the main grip. It is almost identical stat-wise to the regular SMG, with slightly less recoil and marginally greater spread.
 
 ***
 # Shotguns
