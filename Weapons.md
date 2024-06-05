@@ -30,7 +30,7 @@ Added in: v1.0.0 (Overhauled in v1.4.0)
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-The Heavy Revolver isn't just a handgun -- it's a hand_cannon_. It's practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. Above all else, it's the biggest and coolest revolver in the west, east, north, south, and everywhere in between.
+The Heavy Revolver isn't just a handgun -- it's a _handcannon_. It's practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. Above all else, it's the biggest and coolest revolver in the west, east, north, south, and everywhere in between.
 
 ***
 # Submachine Guns
