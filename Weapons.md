@@ -26,7 +26,7 @@ Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is bo
 ## Heavy Revolver
 ![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
 
-Added in: v1.0.0 (Overhauled in v1.4.0)
+Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
@@ -103,7 +103,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
-The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession give it a signature one-two punch that can't be beat. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
+The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession gives it a signature one-two punch that can't be beat. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
