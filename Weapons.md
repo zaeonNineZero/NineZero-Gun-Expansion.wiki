@@ -12,7 +12,7 @@ Added in: v1.0.0 (Overhauled in v1.4.0)
 
 Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-A tried-and-true classic, the six-shooter Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
+A tried-and-true classic. The six-shooting Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
 
 ## Heavy Pistol
 ![heavy_pistol_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/d3090563-1d18-4b08-a026-aa1a07cf2644)
@@ -21,7 +21,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
 
-Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. With more power (and recoil) than the Revolver, this pistol is a weapon whose power you can feel. And if you can handle that much power, it'll make you feel like a boss. 
+Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. Its high-caliber ammunition allows it to dish out more damage per shot than the Revolver--at the cost of considerably higher recoil. But if you can handle that power, you'll feel like a real boss. 
 
 ## Heavy Revolver
 ![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
@@ -30,7 +30,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-The Heavy Revolver isn't just a handgun -- it's a _handcannon_. It's practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. Above all else, it's the biggest and coolest revolver in the west, east, north, south, and everywhere in between.
+A handgun so powerful, it's truly a _handcannon_. The Heavy Revolver is practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. This is not a weapon for the faint of heart--if you can tame its power, you can win any showdown.
 
 ***
 # Submachine Guns
@@ -53,7 +53,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Machine Pistol's bigger brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
+The Machine Pistol's big brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
 
 ## Rapid SMG
 ![rapid_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f54834d6-1277-4d70-a864-38b31809e682)
@@ -62,10 +62,10 @@ Added in: v1.3.0
 
 Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-This Submachine Gun is much like the Micro SMG--only it's fully grown into a specialist-grade CQC weapon. This SMG fires very fast with otherwise unremarkable damage, but the first shot is always perfectly accurate. Accuracy drops off quickly from sustained fire, but this can be mitigated with stock and grip attachments.
+This Submachine Gun is the full-grown distant cousin of the Micro SMG. A specialist-grade CQC weapon by design, the Rapid SMG fires very fast with exceptional first-shot accuracy for an SMG. Accuracy drops off quickly from sustained fire, so consider firing in controlled bursts to make the most of it.
 
 ## Compact SMG
-![submachine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f1ac67e1-fd34-46a8-ba8e-4f394d1aee01)
+![compact_smg_ingame](![image](https://github.com/user-attachments/assets/c2b03932-83e1-4d35-b63d-41481873f29d))
 
 Added in: v1.4.0
 
@@ -94,7 +94,7 @@ Added in: v1.1.0
 
 Ammo Type: Shells **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
-A long-barreled pump-action shotgun, with an even lower rate of fire but greater damage per shot, not to mention a tighter spread cone. This shotgun was designed for hunting big game, hence its focus on power. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+A long-barreled pump-action shotgun, with an lower rate of fire but tighter spread cone, as well as slightly greater stopping power. This shotgun was designed for hunting big game, hence its focus on power. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
 ## Double Barreled Shotgun
 ![double_barreled_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/89b9dd70-8878-4c54-88ac-4b5b5a58206a)
@@ -126,7 +126,7 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Heavy AR is a big and bold automatic rifle. Greater damage output (offset by a lower rate of fire) and a reasonable ammo capacity give the Heavy AR an edge over lighter, faster-firing weapons. Its high recoil and higher maximum spread during automatic fire can sometimes make it unwieldy. Use single shots or short bursts against medium-range targets to minimize the impact of its recoil.
+The Heavy Assault Rifle is the mercenary's choice of automatic rifle. It favors power over precision, with high recoil, quick accuracy dropoff, and greater damage than most of its competition. Unwieldly to the untrained, this rifle is deadly in the hands of skilled gunners.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -137,7 +137,7 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The specialized bigger brother of the Assault Rifle. This long-barreled automatic rifle is tuned for power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but underperforms a bit in close quarters due to its lower ammo capacity and fire rate.
+The specialized bigger brother of the Assault Rifle. This long-barreled automatic rifle is tuned for power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but is somewhat limited in close quarters due to its lower ammo capacity.
 
 ## Bullpup Rifle
 ![bullpup_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4aa6c007-ac65-4499-8573-46ecb15a4331)
@@ -168,7 +168,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
-This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than higher-powered rifles, an acceptable ammo capacity, and excellent accuracy--the Infantry Rifle is a versatile weapon of choice for engaging targets from a distance. Add a scope, and you can use it like a semi-automatic sniper rifle.
+This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than higher-powered rifles, very accurate even at long range--the Infantry Rifle performs well in many combat scenarios. This is a gun that can be used effectively in the early game and lasts well into the late game.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -179,7 +179,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
-The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. Its rate of fire is slower compared to other automatic weapons, but faster than every marksman/sniper-class rifle - and (as the name suggests) it's fully automatic. It chambers the lighter Medium Bullet instead of Advanced Bullets, which does limit its damage output slightly.
+The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. Its rate of fire is slower compared to other automatic weapons, but faster than every marksman/sniper-class rifle - and (as the name suggests) it's a fully automatic weapon. It chambers the lighter Medium Bullet instead of Advanced Bullets to enable its full-auto capability, limiting per-shot damage but enabling quick follow-up shots.
 
 ## Hunting Rifle
 ![hunting_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/61a5d010-ea9d-479f-bad8-6ce8af56ac4a)
@@ -188,20 +188,20 @@ Added in: v1.0.0 (Reworked in v1.3.0)
 
 Ammo Type: Advanced Bullets **|** Capacity: 1 **|** Attachments: Barrel, Scope, Underbarrel
 
-A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the biggest and baddest of creatures out there, with the accuracy needed to do it from way down range. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots.
+A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the largest and nastiest of creatures out there, with the accuracy needed to do it from way down range. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots, so make each one count.
 
-This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+This gun supplements some of its iron cost with wooden planks.
 
 Prior to v1.3.0, the Hunting Rifle used the same model as the recently added Bolt Action Rifle, as well as different sounds and stats.
 
-## Bolt Action Rifle
+## Bolt-Action Rifle
 ![bolt_action_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/097c355e-5303-4318-bc45-7fc1ad72a1e9)
 
 Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
-The Bolt Action Rifle is mechanically simple, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with very high accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers the cheaper Medium Bullet as its ammunition, which is cheaper to produce compared to the more powerful Advanced Bullet.
+The Bolt Action Rifle is mechanically simple, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with very high accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers Medium Bullets, which are cheaper to produce than Advanced Bullets.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -214,5 +214,5 @@ Added in: v1.0.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope, Underbarrel
 
-A fully-matured, militarized bolt-action rifle design, optimized for pinpoint accuracy and delivering excellent single-shot damage by firing higher-caliber ammunition. The Sniper Rifle strikes a balance between fire rate and raw power--fitting right between the semi-automatic Rifle (found in base CGM) and the breechloading Hunting Rifle in performance. The heavier Advanced Bullet it chambers makes it a tad slower to fire than the standard Bolt Action Rifle.
+A fully-matured, militarized bolt-action rifle design--optimized for pinpoint accuracy and excellent single-shot power. The Sniper Rifle fits between the standard semi-automatic Rifle and the Heavy Rifle in rate of fire and damage, and outclasses them both in accuracy. The heavier Advanced Bullet it chambers makes it a tad slower to fire than the standard Bolt-Action Rifle, a necessary tradeoff for its greater power.
 
