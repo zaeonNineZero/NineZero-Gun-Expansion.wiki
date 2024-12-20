@@ -65,7 +65,7 @@ Ammo Type: Basic Bullets **|** Capacity: 40 **|** Attachments: Barrel, Scope, St
 This Submachine Gun is the full-grown distant cousin of the Micro SMG. A specialist-grade CQC weapon by design, the Rapid SMG fires very fast with exceptional first-shot accuracy for an SMG. Accuracy drops off quickly from sustained fire, so consider firing in controlled bursts to make the most of it.
 
 ## Compact SMG
-![compact_smg_ingame](![image](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/c2b03932-83e1-4d35-b63d-41481873f29d))
+![compact_smg_ingame2](https://github.com/user-attachments/assets/9ed871f7-dd4c-4489-ae55-242bcce522bc)
 
 
 Added in: v1.4.0
