@@ -21,7 +21,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
 
-Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. Its high-caliber ammunition allows it to dish out more damage per shot than the Revolver--at the cost of considerably higher recoil. But if you can handle that power, you'll feel like a real boss. 
+Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. Its high-caliber ammunition allows it to dish out more damage per shot than the Revolver--at the cost of considerably higher recoil. 
 
 ## Heavy Revolver
 ![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
@@ -30,7 +30,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-A handgun so powerful, it's truly a _handcannon_. The Heavy Revolver is practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. This is not a weapon for the faint of heart--if you can tame its power, you can win any showdown.
+The handcannon among handguns. The Heavy Revolver is practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil.
 
 ***
 # Submachine Guns
@@ -42,7 +42,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
-The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire and barely acceptable accuracy. While ill-suited to long-range gunfights, the Micro SMG can chew through the competition in close quarters almost as fast as it chews through ammunition.
+The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire and barely acceptable accuracy. It's ill-suited to long-range gunfights, but chews through the competition in close quarters almost as fast as it chews through ammunition.
 
 In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
 
@@ -84,7 +84,7 @@ Added in: v1.3.0
 
 Ammo Type: Shells **|** Capacity: 8 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-A basic pump-action shotgun, similar to the stock CGM Shotgun. It has a lower rate of fire than the standard Shotgun, but hits even harder.
+A basic pump-action shotgun, similar to the stock CGM Shotgun. It has a lower rate of fire than the standard Shotgun, but hits harder.
 
 This gun uses the original Shotgun model from CGM Audio/Visual Enhancements, before the v1.3.0 update.
 
@@ -104,7 +104,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
-The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession gives it a signature one-two punch that can't be beat. Use this when you need to get up close and personal--or when you need to get someone off your lawn.
+The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession gives it a signature one-two punch. Use this when you really need to get up close and personal.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -115,7 +115,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but sustained fire quickly makes up for this. All that firepower also means high recoil, making it unwieldy without the use of a shoulder stock.
+The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but sustained fire quickly makes up for this. All that firepower also means high recoil, making it unwieldy without a shoulder stock.
 
 ***
 # Rifles
