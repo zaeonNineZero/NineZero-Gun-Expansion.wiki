@@ -8,21 +8,21 @@ NZGE also adds over a dozen attachments to use with both the addon's guns and th
 
 Added in: v1.1.0
 
-A simple muzzle attachment to reduce muzzle flash intensity and slightly decrease acoustic range. It has no other stat modifiers.
+A simple muzzle attachment to reduce muzzle flash intensity and slightly reduce projectile spread. It has no other stat modifiers.
 
 ## Muzzle Brake
 ![muzzle_brake_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/659cc3e5-9e72-4f8a-89c0-75d1bfda76e5)
 
 Added in: v1.1.0
 
-The muzzle brake redirects a gun's exhaust gases to help reduce recoil. Its weight inherently reduces ADS speed by a small amount.
+The muzzle brake redirects a gun's exhaust gases to help reduce recoil and projectile spread. Its weight inherently reduces ADS speed by a small amount.
 
 ## Extended Barrel
 ![extended_barrel_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2239c030-30be-45c4-9b7d-041b9bb88d58)
 
 Added in: v1.1.0
 
-This attachable barrel extension improves projectile accuracy and velocity, which in turn improves damage slightly. Its size reduces ADS speed slightly.
+This attachable barrel extension improves projectile accuracy and velocity, which in turn improves damage slightly. Its size reduces ADS speed though.
 
 ***
 # Scopes
@@ -33,7 +33,7 @@ This attachable barrel extension improves projectile accuracy and velocity, whic
 
 Added in: v1.1.0
 
-This unobtrusive reflex sight provides no additional zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, making it easier to spot flanking targets or aim in close quarters.
+This unobtrusive reflex sight provides no additional zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, suitable for close-quarters combat.
 
 ## Chevron Scope
 ![chevron_scope_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4a255e3f-7119-42a7-a026-c6cdaf5918e3)
@@ -73,7 +73,7 @@ A solid rifle stock that provides a sturdy shoulder resting point. It reduces re
 
 Added in: v1.0.0
 
-Fitting between the Tactical Stock and the Weighted Stock, the Stabilizing Stock reduces recoil and spread significantly without reducing the fire rate. It reduces ADS speed less than the Weighted Stock as well, which helps in situations where faster target acquisition is required.
+Fitting between the Tactical Stock and the Weighted Stock, the Stabilizing Stock reduces recoil significantly, and spread by a lesser amount. It reduces ADS speed less than the Weighted Stock as well, which helps in situations where faster target acquisition is required.
 
 ## Carbine Stock
 ![carbine_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/04a25e48-fd08-4f1d-82d3-05d7024b4f08)
@@ -94,7 +94,7 @@ A shorter version of the Light Stock. It logically provides half the recoil and 
 
 Added in: v1.1.0
 
-A heavier variant of the Solid Stock with an added cheek rest. It significantly reduces recoil and greatly improves spread, but reduces ADS speed considerably in the process. It also reduces rate of fire in a similar vein to the Weighted Stock.
+A heavier variant of the Solid Stock with an added cheek rest. It significantly reduces recoil and greatly improves spread, but reduces ADS speed considerably in the process.
 
 ***
 # Underbarrel
