@@ -1,4 +1,4 @@
-![nzgmaddon_newlogo1](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/78c6b502-f7f4-42ab-a861-2395d2f79c65)
+![nzge_newlogo1](https://github.com/user-attachments/assets/592191dc-8672-44d8-8540-9e7e3bba8fe3)
 
 Welcome to the wiki for **NineZero's Gun Expansion**!
 
