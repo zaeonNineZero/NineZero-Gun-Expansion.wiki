@@ -67,6 +67,7 @@ This Submachine Gun is the full-grown distant cousin of the Micro SMG. A special
 ## Compact SMG
 ![compact_smg_ingame](![image](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/c2b03932-83e1-4d35-b63d-41481873f29d))
 
+
 Added in: v1.4.0
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
