@@ -22,7 +22,7 @@ The muzzle brake redirects a gun's exhaust gases to help reduce recoil and proje
 
 Added in: v1.1.0
 
-This attachable barrel extension improves projectile accuracy and velocity, which in turn improves damage slightly. Its size reduces ADS speed though.
+This attachable barrel extension improves projectile accuracy and velocity; this also slightly improves damage per shot. Its size reduces ADS speed by a small amount.
 
 ***
 # Scopes
@@ -33,7 +33,7 @@ This attachable barrel extension improves projectile accuracy and velocity, whic
 
 Added in: v1.1.0
 
-This unobtrusive reflex sight provides no additional zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, suitable for close-quarters combat.
+This unobtrusive reflex sight provides minimal zoom, but improves target acquisition and aiming speed. Aiming with this scope maintains a higher field of view, suitable for close-quarters combat.
 
 ## Chevron Scope
 ![chevron_scope_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4a255e3f-7119-42a7-a026-c6cdaf5918e3)
@@ -49,7 +49,7 @@ A medium-zoom scope optimized for mid-to-long-range combat whilst maintaining a 
 
 Added in: v1.2.0
 
-A full-sized sniper's scope for maximum zoom. It has the highest zoom of any scope in CGM or NZGE, which consequently makes it harder to spot flanking targets or maneuver in close quarters. It is best used on highly accurate, long-range rifles.
+A full-sized sniper's scope for maximum zoom. It has greater zoom than the Long Scope, making it excellent for very-long distances but poor for close quarters. It is best used on highly accurate rifles that can take advantage of the high zoom.
 
 ***
 # Stocks
