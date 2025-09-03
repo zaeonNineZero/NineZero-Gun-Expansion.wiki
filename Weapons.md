@@ -12,7 +12,7 @@ Added in: v1.0.0 (Overhauled in v1.4.0)
 
 Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-A tried-and-true classic. The six-shooting Revolver trades versatility for power. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot. It's a weapon that rewards steady aim and a disciplined trigger finger.
+A tried-and-true classic. The six-shooting Revolver rewards steady aim and a disciplined trigger finger. It has a lower rate of fire and ammo capacity than the Pistol, and in return has greater damage per shot.
 
 ## Heavy Pistol
 ![heavy_pistol_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/d3090563-1d18-4b08-a026-aa1a07cf2644)
@@ -21,7 +21,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
 
-Chambered for Advanced Bullets rather than Basic Bullets, the Heavy Pistol is both a powerhouse and a status symbol. Its high-caliber ammunition allows it to dish out more damage per shot than the Revolver--at the cost of considerably higher recoil. 
+The Heavy Pistol is both a powerhouse and a status symbol. Loading and firing Advanced Bullets allows it to dish out more damage per shot pistols that fire the Basic Bullet, but this comes with the cost of high recoil. 
 
 ## Heavy Revolver
 ![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
@@ -42,7 +42,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
-The Micro SMG is basically "spray-and-pray" in a box. This tiny automatic machine pistol spits bullets with a very high rate of fire and barely acceptable accuracy. It's ill-suited to long-range gunfights, but chews through the competition in close quarters almost as fast as it chews through ammunition.
+This compact machine pistol packs a very high rate of fire and barely acceptable accuracy. .
 
 In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
 
@@ -53,7 +53,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Machine Pistol's big brother. An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon, balancing a high rate of fire with controllability. It can take all four types of attachments for maximum adaptability.
+An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon. It balances a high rate of fire with excellent controllability.
 
 ## Rapid SMG
 ![rapid_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f54834d6-1277-4d70-a864-38b31809e682)
