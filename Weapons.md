@@ -21,7 +21,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope
 
-The Heavy Pistol is both a powerhouse and a status symbol. Loading and firing Advanced Bullets allows it to dish out more damage per shot pistols that fire the Basic Bullet, but this comes with the cost of high recoil. 
+The Heavy Pistol is both a powerhouse and a status symbol. Loading and firing Advanced Bullets, this powerful handgun dishes out more damage per shot than pistols that fire Basic Bullets. This comes with the cost of high recoil and an 8-round magazine. 
 
 ## Heavy Revolver
 ![heavy_revolver_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/2d3be98b-cd17-47f2-9085-2afd6d1cd259)
@@ -30,7 +30,7 @@ Added in: v1.4.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 
-The handcannon among handguns. The Heavy Revolver is practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil.
+The handcannon among handguns. The Heavy Revolver is practically the closest you can get to shooting someone with a semi-truck, its power tempered only by its low rate of fire and high recoil. Make sure your actually hit what you're shooting though, or the longer cooldown might get you into trouble.
 
 ***
 # Submachine Guns
@@ -42,7 +42,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
-This compact machine pistol packs a very high rate of fire and barely acceptable accuracy. .
+This compact machine pistol packs a very high rate of fire and barely acceptable accuracy. The Micro SMG is most powerful in close quarters, quickly filling a room with lead. Conversely, its high spread makes it more difficult to use at long range.
 
 In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE.
 
@@ -53,7 +53,7 @@ Added in: v1.0.0
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-An automatic carbine chambered in low-caliber Basic Bullets, the Submachine Gun is a versatile weapon. It balances a high rate of fire with excellent controllability.
+An automatic carbine chambered in low-caliber Basic Bullets. The Submachine Gun is a versatile weapon, balancing a high rate of fire with excellent controllability.
 
 ## Rapid SMG
 ![rapid_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f54834d6-1277-4d70-a864-38b31809e682)
@@ -95,7 +95,9 @@ Added in: v1.1.0
 
 Ammo Type: Shells **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
-A long-barreled pump-action shotgun, with an lower rate of fire but tighter spread cone, as well as slightly greater stopping power. This shotgun was designed for hunting big game, hence its focus on power. It is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+A long-barreled pump-action shotgun, with an lower rate of fire but tighter spread cone, as well as slightly greater stopping power. This shotgun was designed for hunting big game, hence its focus on power.
+
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 ## Double Barreled Shotgun
 ![double_barreled_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/89b9dd70-8878-4c54-88ac-4b5b5a58206a)
@@ -104,7 +106,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 2 **|** Attachments: Scope
 
-The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two deadly scattershots in quick succession gives it a signature one-two punch. Use this when you really need to get up close and personal.
+The classic broomstick. Its single-shot damage is a bit lackluster, as is its accuracy, but its ability to fire two shots in quick succession gives it a signature one-two punch. Carefully place your shots and time your reloads to make the most out of this potent shotgun.
 
 This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
 
@@ -115,7 +117,7 @@ Added in: v1.2.0
 
 Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The big brother among shotguns is a fully automatic beast, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low, but sustained fire quickly makes up for this. All that firepower also means high recoil, making it unwieldy without a shoulder stock.
+The Automatic Shotgun is a beastly gun, delivering sustained volleys of fire downrange at a fairly quick rate. Its damage per shot is low for a shotgun, but its sustained fire quickly makes up for this. All that firepower also means high recoil, making it unwieldy without a shoulder stock.
 
 ***
 # Rifles
@@ -127,9 +129,9 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Heavy Assault Rifle is the mercenary's choice of automatic rifle. It favors power over precision, with high recoil, quick accuracy dropoff, and greater damage than most of its competition. Unwieldly to the untrained, this rifle is deadly in the hands of skilled gunners.
+The Heavy Assault Rifle favors power over precision. High recoil, quick accuracy dropoff, and high damage per shot make this rifle unwieldy but rewarding. Consider firing in short spurts at medium to long ranges to keep its recoil under control.
 
-This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 ## Battle Rifle
 ![battle_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/3a80bf39-2089-459c-ae24-4c038b385964)
@@ -138,7 +140,7 @@ Added in: v1.0.0
 
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The specialized bigger brother of the Assault Rifle. This long-barreled automatic rifle is tuned for power and accuracy, with high damage and mild accuracy dropoff. It performs excellently at medium and even long ranges, but is somewhat limited in close quarters due to its lower ammo capacity.
+This long-barreled automatic rifle is tuned for precision, with high damage and low accuracy dropoff from sustained fire. It performs well at all ranges, but requires good shot placement as it holds only 20 rounds without enchantments.
 
 ## Bullpup Rifle
 ![bullpup_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4aa6c007-ac65-4499-8573-46ecb15a4331)
@@ -158,7 +160,7 @@ Added in: v1.2.0
 
 Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
-The Machine Gun (considered a rifle for simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun. Bulky, brutish, and boisterous, this beast chews through ammunition to unleash a hail of suppressive fire downrange. While it lacks in accuracy and is quite expensive, the Machine Gun's rate of fire gives it a commanding presence on the battlefield.
+The Machine Gun (considered a rifle for simplicity) is what you get when you mix the attributes of the Assault Rifle and Minigun. Bulky, brutish, and boisterous, the Machine Gun specializes in suppressive fire. It lacks in accuracy and is quite expensive, but its ability to equip attachments makes it more versatile than the Minigun.
 
 ***
 
@@ -169,9 +171,9 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
-This vintage-style semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than higher-powered rifles, very accurate even at long range--the Infantry Rifle performs well in many combat scenarios. This is a gun that can be used effectively in the early game and lasts well into the late game.
+This vintage-looking semi-automatic rifle is a jack-of-all-trades. Moderately but not overwhelmingly powerful, faster to fire than most higher-powered rifles, very accurate even at long range -- the Infantry Rifle performs well in many combat scenarios. This is a gun that can be used quite effectively in the early game, and lasts well into the late game.
 
-This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 ## Automatic Sniper Rifle
 ![automatic_sniper_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/6af9c2c9-af99-4208-bed4-632887f70e02)
@@ -180,7 +182,7 @@ Added in: v1.3.0
 
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
-The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. Its rate of fire is slower compared to other automatic weapons, but faster than every marksman/sniper-class rifle - and (as the name suggests) it's a fully automatic weapon. It chambers the lighter Medium Bullet instead of Advanced Bullets to enable its full-auto capability, limiting per-shot damage but enabling quick follow-up shots.
+The Automatic Sniper Rifle is a souped-up self-loading rifle that serves as a versatile sniper-class weapon. Its rate of fire is slower compared to other automatic weapons, but still high enough to outpace its fellow sniper and marksman rifles. It chambers the lighter Medium Bullet instead of Advanced Bullets, which makes it less expensive to use long-term.
 
 ## Hunting Rifle
 ![hunting_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/61a5d010-ea9d-479f-bad8-6ce8af56ac4a)
@@ -189,9 +191,9 @@ Added in: v1.0.0 (Reworked in v1.3.0)
 
 Ammo Type: Advanced Bullets **|** Capacity: 1 **|** Attachments: Barrel, Scope, Underbarrel
 
-A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the largest and nastiest of creatures out there, with the accuracy needed to do it from way down range. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots, so make each one count.
+A vintage, single-shot breechloading rifle. Don't let the 'vintage' nomenclature fool you--this longnecked rifle was designed to fell the nastiest of creatures from the longest of ranges. Since it can only hold 1 bullet at a time, there's a lengthy delay between shots, so make each one count.
 
-This gun supplements some of its iron cost with wooden planks.
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 Prior to v1.3.0, the Hunting Rifle used the same model as the recently added Bolt Action Rifle, as well as different sounds and stats.
 
@@ -204,7 +206,7 @@ Ammo Type: Medium Bullets **|** Capacity: 4 **|** Attachments: Barrel, Scope
 
 The Bolt Action Rifle is mechanically simple, loading from a sliding chamber attached to a rotating bolt handle. It hits quite hard with very high accuracy, and has a decent (but still slow) rate of fire. The main selling point of this rifle is that it chambers Medium Bullets, which are cheaper to produce than Advanced Bullets.
 
-This gun is a 'vintage-style' weapon that supplements some of its iron cost with wooden planks.
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 The Bolt Action Rifle uses the same model used by the Hunting Rifle prior to the v1.3.0 update.
 
@@ -215,5 +217,5 @@ Added in: v1.0.0
 
 Ammo Type: Advanced Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope, Underbarrel
 
-A fully-matured, militarized bolt-action rifle design--optimized for pinpoint accuracy and excellent single-shot power. The Sniper Rifle fits between the standard semi-automatic Rifle and the Heavy Rifle in rate of fire and damage, and outclasses them both in accuracy. The heavier Advanced Bullet it chambers makes it a tad slower to fire than the standard Bolt-Action Rifle, a necessary tradeoff for its greater power.
+A fully-matured, militarized bolt-action rifle optimized for pinpoint accuracy and high single-shot power. The Sniper Rifle fits between the semi-automatic Rifle and the Heavy Rifle in rate of fire and damage, and outclasses them both in accuracy. The heavier Advanced Bullet it chambers makes it a tad slower to fire than the standard Bolt-Action Rifle, a necessary tradeoff for its greater power.
 
