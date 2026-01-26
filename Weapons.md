@@ -15,7 +15,7 @@ Ammo Type: Basic Bullets **|** Capacity: 6 **|** Attachments: Barrel, Scope
 A tried-and-true classic. Trading fire rate and ammo capacity for damage output, the Revolver rewards steady aim and a disciplined trigger finger.
 
 ## Heavy Pistol
-![heavy_pistol_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/d3090563-1d18-4b08-a026-aa1a07cf2644)
+<img width="452" height="277" alt="heavy_pistol_v1.5" src="https://github.com/user-attachments/assets/edf45fc0-6452-4891-ae05-b54ff9156198" />
 
 Added in: v1.4.0
 
@@ -36,9 +36,9 @@ The Heavy Revolver is practically the closest you can get to shooting someone wi
 # Submachine Guns
 ***
 ## Micro SMG
-![micro_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/0d13f387-7eec-4b50-b811-f79b7c094f65)
+<img width="379" height="278" alt="micro_smg_v1 5" src="https://github.com/user-attachments/assets/52da1978-715c-42e2-81e2-d550aaa7215b" />
 
-Added in: v1.0.0
+Added in: v1.0.0 (Overhauled in v1.5.0)
 
 Ammo Type: Basic Bullets **|** Capacity: 32 **|** Attachments: Barrel, Scope, Stock
 
@@ -47,16 +47,16 @@ This compact machine pistol packs a very high rate of fire, at the cost of moder
 _In early versions of NZGE, this gun was called the "Uzi", and this is reflected in the item ID in all 1.19.2 versions of NZGE._
 
 ## Submachine Gun
-![submachine_gun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f1ac67e1-fd34-46a8-ba8e-4f394d1aee01)
+<img width="487" height="240" alt="submachine_gun_v1 5" src="https://github.com/user-attachments/assets/ef364fca-13f7-4bdc-b879-bcc7aa8df6b5" />
 
-Added in: v1.0.0
+Added in: v1.0.0 (Overhauled in v1.5.0)
 
 Ammo Type: Basic Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 An automatic carbine chambered in low-caliber Basic Bullets. The Submachine Gun is a versatile weapon, balancing power, speed, and controllability.
 
 ## Rapid SMG
-![rapid_smg_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/f54834d6-1277-4d70-a864-38b31809e682)
+<img width="522" height="261" alt="rapid_smg_v1 5" src="https://github.com/user-attachments/assets/baa6d316-33db-4869-8391-0251a30e891d" />
 
 Added in: v1.3.0
 
@@ -78,7 +78,7 @@ An alternative submachine gun configuration, with its mag well built into the ma
 # Shotguns
 ***
 ## Pump Shotgun
-![pump_shotgun_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/09e76247-3649-4a61-8855-c34540dcd905)
+<img width="532" height="238" alt="pump_shotgun_v1 5" src="https://github.com/user-attachments/assets/c6768092-0a2b-4ed4-96d6-043f00259a83" />
 
 Added in: v1.3.0
 
@@ -120,7 +120,7 @@ Ammo Type: Shells **|** Capacity: 14 **|** Attachments: Barrel, Scope, Stock, Un
 A drum-fed shotgun capable of fully-automatic firing, delivering powerful volleys of buckshot downrange at a brisk rate. All that firepower also means high recoil, making it unwieldy without a shoulder stock.
 
 ***
-# Rifles
+# Assault Rifles & Machine Guns
 ***
 ## Heavy Assault Rifle
 ![heavy_assault_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ff597bf1-f20d-4a8b-ba8b-b3e85467728c)
@@ -134,16 +134,16 @@ The Heavy Assault Rifle favors power over precision. High recoil and high damage
 This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
 ## Battle Rifle
-![battle_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/3a80bf39-2089-459c-ae24-4c038b385964)
+<img width="561" height="276" alt="battle_rifle_v1 5" src="https://github.com/user-attachments/assets/7f05b5fc-8452-4541-8900-5d912a13a7ae" />
 
-Added in: v1.0.0
+Added in: v1.0.0 (Overhauled in v1.5.0)
 
 Ammo Type: Medium Bullets **|** Capacity: 20 **|** Attachments: Barrel, Scope, Stock, Underbarrel
 
 This long-barreled automatic rifle is tuned for precision, with high damage and good accuracy during sustained fire. It performs well at all ranges, limited only by its 20 round magazine.
 
 ## Bullpup Rifle
-![bullpup_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/4aa6c007-ac65-4499-8573-46ecb15a4331)
+<img width="563" height="276" alt="bullpup_rifle_v1 5" src="https://github.com/user-attachments/assets/bea857c8-4282-49e0-8709-fc0f2868f0eb" />
 
 Added in: v1.4.0
 
@@ -163,11 +163,12 @@ Ammo Type: Medium Bullets **|** Capacity: 30 **|** Attachments: Barrel, Scope, S
 Bulky, brutish, and boisterous, the Machine Gun specializes in suppressive fire. It has subpar accuracy and is quite expensive, but its ability to equip attachments makes it more versatile than heavier weapons like the Minigun.
 
 ***
-
+# Marksman & Sniper Rifles
+***
 ## Infantry Rifle
-![infantry_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/b6d103cb-a5b9-459f-8ce2-b542e0ef9966)
+<img width="535" height="227" alt="infantry_rifle_v1 5" src="https://github.com/user-attachments/assets/f923c6aa-b340-4494-be9c-0d879fa6b95f" />
 
-Added in: v1.3.0
+Added in: v1.3.0 (Overhauled in v1.5.0)
 
 Ammo Type: Medium Bullets **|** Capacity: 14 **|** Attachments: Barrel, Scope, Underbarrel
 
@@ -175,10 +176,21 @@ This vintage-looking semi-automatic rifle is a jack-of-all-trades, performing we
 
 This weapon uses wooden planks in its recipe, and costs less iron as a result.
 
-## Automatic Sniper Rifle
-![automatic_sniper_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/6af9c2c9-af99-4208-bed4-632887f70e02)
+## Lever Action Rifle
+<img width="548" height="221" alt="lever_action_rifle" src="https://github.com/user-attachments/assets/ef2945fe-514d-4ed4-9f2a-9bfc36a21c77" />
 
-Added in: v1.3.0
+Added in: v1.5.0
+
+Ammo Type: Basic Bullets **|** Capacity: 8 **|** Attachments: Barrel, Scope, Underbarrel
+
+A iconic class of rifle once common on the arid frontier. It's quick for a manually-operated rifle, and is both powerful and accurate. Best of all, it's chambered for Basic Bullets, making it cheaper to keep yourself stocked up on ammo.
+
+This weapon uses wooden planks in its recipe, and costs less iron as a result.
+
+## Automatic Sniper Rifle
+<img width="564" height="276" alt="auto_sniper_v1 5" src="https://github.com/user-attachments/assets/132f1db5-fe5c-49ea-825d-d3de7fab13b6" />
+
+Added in: v1.3.0 (Overhauled in v1.5.0)
 
 Ammo Type: Medium Bullets **|** Capacity: 16 **|** Attachments: Barrel, Scope, Underbarrel
 
@@ -198,7 +210,7 @@ This weapon uses wooden planks in its recipe, and costs less iron as a result.
 _Prior to v1.3.0, the Hunting Rifle used the same model as the recently added Bolt Action Rifle, as well as different sounds and stats._
 
 ## Bolt-Action Rifle
-![bolt_action_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/097c355e-5303-4318-bc45-7fc1ad72a1e9)
+<img width="550" height="258" alt="bolt_action_rifle_v1 5" src="https://github.com/user-attachments/assets/ef52ed91-d42b-41ec-ae56-f2054a85eb91" />
 
 Added in: v1.3.0
 
@@ -211,7 +223,7 @@ This weapon uses wooden planks in its recipe, and costs less iron as a result.
 _The Bolt Action Rifle uses the same model used by the Hunting Rifle prior to the v1.3.0 update._
 
 ## Sniper Rifle
-![sniper_rifle_ingame](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/21b75159-36bf-496d-b401-df0d8b520e3f)
+<img width="549" height="256" alt="sniper_rifle_v1 5" src="https://github.com/user-attachments/assets/9799ae5a-4d95-4ea2-a0e3-2ea072f5c983" />
 
 Added in: v1.0.0
 
