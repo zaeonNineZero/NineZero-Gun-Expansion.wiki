@@ -4,7 +4,7 @@ NZGE also adds over a dozen attachments to use with both the addon's guns and th
 # Barrels
 ***
 ## Flash Hider
-![flash_hider_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ad89f625-f26c-40e7-b042-16c2ca7af991)
+<img width="451" height="286" alt="flash_hider" src="https://github.com/user-attachments/assets/5bf409b6-8023-47ec-b43a-6823922fb2a4" />
 
 Added in: v1.1.0
 
