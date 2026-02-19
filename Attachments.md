@@ -62,11 +62,11 @@ Added in: v1.0.0
 Just a tactical stock that can be recolored using dyes. It otherwise looks the same as the tactical stock and has the same stat modifiers.
 
 ## Solid Stock
-![solid_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/de31a59b-16ba-4bc9-8a36-239c29cdf8ba)
+<img width="521" height="319" alt="solid_stock" src="https://github.com/user-attachments/assets/ba8dd2ce-e972-4036-8cdd-ad9ccb2bea00" />
 
 Added in: v1.0.0
 
-A solid rifle stock that provides a sturdy shoulder resting point. It reduces recoil and spread better than both the light stock and tactical stock, but reduces ADS speed by a fair amount.
+A solid rifle stock that provides a sturdy shoulder resting point. It reduces recoil and spread better than both the light stock and tactical stock, but reduces ADS speed further.
 
 ## Stabilizing Stock
 ![stabilizing_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/19bc1073-2adf-4274-ae60-a76664334ab1)
@@ -80,7 +80,7 @@ Fitting between the Tactical Stock and the Weighted Stock, the Stabilizing Stock
 
 Added in: v1.1.0
 
-A comfortable stock with similar stat modifiers to the Tactical Stock, with overall slightly better recoil reduction. It also looks particularly nice on a variety of guns, from shotguns to rifles.
+A comfortable stock with similar stat modifiers to the Tactical Stock, with slightly worse recoil reduction and slightly better spread reduction. It also looks particularly nice on a variety of guns, from shotguns to rifles.
 
 ## Short Stock
 ![short_stock_redner](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/ddef2fb4-fcb4-4dc9-9c6e-03195056f737)
@@ -90,11 +90,18 @@ Added in: v1.1.0
 A shorter version of the Light Stock. It logically provides half the recoil and spread reduction compared to the Light Stock, but without reducing ADS speed.
 
 ## Marksman Stock
-![marksman_stock_render](https://github.com/zaeonNineZero/NineZero-Gun-Expansion/assets/73247851/fffb3d9c-f8bf-45cf-af96-3588d713de52)
+<img width="533" height="396" alt="marksman_stock" src="https://github.com/user-attachments/assets/e58613b5-39a3-4b8c-ae24-c531053de020" />
 
 Added in: v1.1.0
 
-A heavier variant of the Solid Stock with an added cheek rest. It significantly reduces recoil and greatly improves spread, but reduces ADS speed considerably in the process.
+A heavier counterpart to the Solid Stock, with an added cheek rest. It significantly reduces recoil and spread, but reduces ADS speed considerably.
+
+## Skeleton Stock
+<img width="427" height="347" alt="skeleton_stock" src="https://github.com/user-attachments/assets/08c36515-e1cd-4f28-a40b-e03cf325dca9" />
+
+Added in: v1.5.0
+
+A lighter rifle stock with a skeletal frame. It has the same .
 
 ***
 # Underbarrel
@@ -104,4 +111,4 @@ A heavier variant of the Solid Stock with an added cheek rest. It significantly 
 
 Added in: v1.1.0
 
-An angled foregrip that improves general stability when firing. It fits between the light grip and the specialized grip, and as such does not affect ADS speed.
+An angled foregrip that improves general stability when firing. It fits between the light grip and the specialized grip, with moderate recoil and spread reduction and no modifier to ADS speed.
